@@ -12,13 +12,11 @@ export const AppConfig = {
   /** Shown after `whoami` / stack line (middle dots). */
   terminalStack:
     'TypeScript · Node.js · NestJS · Express · React · Next.js · Docker · AWS · Monolithic & Microservices · Redis · Postgres · MongoDB',
-  /** Optional profile links (omit or leave empty to hide a slot). */
+  /** Profile links (footer + terminal `ls socials`). */
   social: {
-    github: 'https://github.com/',
-    twitter: 'https://x.com/',
-    linkedin: 'https://www.linkedin.com/in/',
-    codepen: 'https://codepen.io/',
-    email: 'mailto:hello@example.com',
+    twitter: 'https://x.com/tranhoang711',
+    github: 'https://github.com/nmtv711',
+    email: 'mailto:tranhoang.finizz@gmail.com',
   },
 } as const;
 

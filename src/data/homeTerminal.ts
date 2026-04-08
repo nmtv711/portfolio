@@ -24,11 +24,9 @@ export const homeAsciiLines = [
 ] as const;
 
 export const homeSocials: readonly HomeSocial[] = [
-  { url: 'https://github.com/', label: 'github' },
-  { url: 'https://x.com/', label: 'x / twitter' },
-  { url: 'https://www.linkedin.com/in/', label: 'linkedin' },
-  { url: 'https://codepen.io/', label: 'codepen' },
-  { url: 'mailto:hello@example.com', label: 'email' },
+  { url: 'https://x.com/tranhoang711', label: 'x / twitter' },
+  { url: 'https://github.com/nmtv711', label: 'github' },
+  { url: 'mailto:tranhoang.finizz@gmail.com', label: 'email' },
 ] as const;
 
 export const homeProducts: readonly HomeProduct[] = [

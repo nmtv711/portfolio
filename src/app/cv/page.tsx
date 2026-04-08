@@ -1,23 +1,37 @@
 import type { Metadata } from 'next';
-import Link from 'next/link';
+import { CvDocument } from '@/components/CvDocument';
+import { AppConfig } from '@/utils/AppConfig';
+import { getBaseUrl } from '@/utils/Helpers';
 
-export const metadata: Metadata = {
-  title: 'CV',
-  description: 'Curriculum vitae',
-};
+const cvTitle = `CV — ${AppConfig.authorDisplayName}`;
+const cvDescription = `${AppConfig.authorDisplayName} — ${AppConfig.terminalRole} · curriculum vitae`;
 
+export function generateMetadata(): Metadata {
+  const baseUrl = getBaseUrl();
+  const canonical = `${baseUrl}/cv`;
+
+  return {
+    title: cvTitle,
+    description: cvDescription,
+    alternates: { canonical },
+    openGraph: {
+      type: 'website',
+      url: canonical,
+      title: cvTitle,
+      description: cvDescription,
+    },
+    twitter: {
+      card: 'summary_large_image',
+      title: cvTitle,
+      description: cvDescription,
+    },
+  };
+}
+
+/**
+ * Printable-style CV route backed by `src/data/cv.ts`.
+ * @returns Full-page résumé layout.
+ */
 export default function CvPage() {
-  return (
-    <div className="mx-auto max-w-3xl px-4 py-8">
-      <h1 className="text-2xl font-bold">CV</h1>
-      <p className="mt-3 text-muted">
-        <Link
-          className="text-cyan underline-offset-4 hover:text-green"
-          href="/"
-        >
-          cd home
-        </Link>
-      </p>
-    </div>
-  );
+  return <CvDocument />;
 }

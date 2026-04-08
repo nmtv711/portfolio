@@ -22,10 +22,8 @@ export function SiteFooter() {
   const year = new Date().getFullYear();
 
   const socialEntries = [
-    socialEntryOrUndefined('github', 'github', AppConfig.social.github),
     socialEntryOrUndefined('twitter', 'x / twitter', AppConfig.social.twitter),
-    socialEntryOrUndefined('linkedin', 'linkedin', AppConfig.social.linkedin),
-    socialEntryOrUndefined('codepen', 'codepen', AppConfig.social.codepen),
+    socialEntryOrUndefined('github', 'github', AppConfig.social.github),
     socialEntryOrUndefined('email', 'email', AppConfig.social.email),
   ].filter((entry): entry is SocialEntry => entry !== undefined);
 

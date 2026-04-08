@@ -347,7 +347,7 @@ export function runHomeTerminalClient(
         `Building things on the web from ${AppConfig.terminalLocation}.`,
       ],
       contact: () => 'CONTACT',
-      'ls socials': () => ['github  twitter  linkedin  codepen  email'],
+      'ls socials': () => ['twitter  github  email'],
       'echo hello': () => ['hello'],
       clear: () => 'CLEAR',
 
